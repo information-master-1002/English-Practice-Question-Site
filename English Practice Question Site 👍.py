@@ -150,7 +150,6 @@ if generate_btn:
                 candidate_models = [
                     "gemini-3.5-flash-lite",
                     "gemini-3-flash-preview",
-                    "gemini-2.5-flash-lite",
                 ]
 
                 response = None
@@ -158,7 +157,7 @@ if generate_btn:
 
                 for model_name in candidate_models:
                     # 每個模型最多嘗試 2 次
-                    for attempt in range(2):
+                    for attempt in range(3):
                         try:
                             response = client.models.generate_content(
                                 model=model_name,
